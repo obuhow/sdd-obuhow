@@ -1,6 +1,6 @@
-# SDD — Obuhow edition
+# SDD Obuhow edition
 
-SDD — Obuhow Edition — лёгкая модульная реализация Spec-Driven Development
+SDD Obuhow Edition — лёгкая модульная реализация Spec-Driven Development
 
 - простой шаблон для SDD / агентской разработки,
 - скиллы для агентов,
